@@ -1,29 +1,32 @@
 <html>
-    <head>
-        <link rel="stylesheet" href="index.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <div class="score">
-            <div>
-                <h3>HOME</h3>
-                <h2 id="homescore-el">0</h2>
-                <button class="button" onclick="home1()">+ 1</button>
-                <button class="button" onclick="home2()">+ 2</button>
-                <button class="button" onclick="home3()">+ 3</button>
-            </div>
-                <button id="reset-score" onclick="resetButton()">Reset</button>
-            
-            <div>
-                <h3>GUEST</h3>
-                <h2 id="guestscore-el">0</h2>
-                <button class="button" onclick="guest1()">+ 1</button>
-                <button class="button" onclick="guest2()">+ 2</button>
-                <button class="button" onclick="guest3()">+ 3</button>
-            </div>
-        </div>
-        <script src="index.js"></script>
-    </body>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="score">
+      <div>
+        <h3>HOME</h3>
+        <h2 id="homescore-el">0</h2>
+        <button class="button" onclick="home1()">+ 1</button>
+        <button class="button" onclick="home2()">+ 2</button>
+        <button class="button" onclick="home3()">+ 3</button>
+      </div>
+      <button id="reset-score" onclick="resetButton()">Reset</button>
+
+      <div>
+        <h3>AWAY</h3>
+        <h2 id="guestscore-el">0</h2>
+        <button class="button" onclick="guest1()">+ 1</button>
+        <button class="button" onclick="guest2()">+ 2</button>
+        <button class="button" onclick="guest3()">+ 3</button>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
 </html>
